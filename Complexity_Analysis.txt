@@ -1,0 +1,111 @@
+# HEXAWARE – DAY 1 ASSIGNMENT
+## Complexity Analysis – Set 2: Retail Banking Transaction Review
+
+### TASK 1: SEARCHING TECHNIQUES
+
+**Approaches Used:** Linear Search and Binary Search
+
+| Complexity | Linear Search | Binary Search |
+|---|---|---|
+| Best Case | O(1) | O(1) |
+| Average Case | O(n) | O(log n) |
+| Worst Case | O(n) | O(log n) |
+| Space Complexity | O(1) | O(1) |
+
+**Justification:**
+Linear Search checks elements one by one. Binary Search repeatedly divides the sorted data into halves. Binary Search is more efficient for large sorted datasets.
+
+---
+
+### TASK 2: SORTING TECHNIQUES
+
+**Approaches Used:** Insertion Sort and Merge Sort
+
+| Complexity | Insertion Sort | Merge Sort |
+|---|---|---|
+| Best Case | O(n) | O(n log n) |
+| Average Case | O(n²) | O(n log n) |
+| Worst Case | O(n²) | O(n log n) |
+| Space Complexity | O(1) | O(n) |
+
+**Stability:**
+- Insertion Sort is stable because it maintains the original order of records with equal dates.
+- Merge Sort is stable because it selects the left-side element first when both dates are equal.
+
+**Justification:**
+Insertion Sort is simple and suitable for small or nearly sorted datasets. Merge Sort is efficient for large datasets because it uses divide and conquer.
+
+---
+
+### TASK 3: DUPLICATE TRANSACTION DETECTION
+
+**Approach Used:** Nested Loop (Brute Force)
+
+| Complexity | Value |
+|---|---|
+| Best Case | O(n²) |
+| Average Case | O(n²) |
+| Worst Case | O(n²) |
+| Space Complexity | O(1) auxiliary space |
+
+**Justification:**
+Nested loops compare each transaction with the remaining transactions. If the account number, amount, and merchant are the same and the time difference is within 60 seconds, the transaction is identified as a duplicate.
+
+This approach is simple to implement and does not require advanced data structures. However, it is less efficient for large datasets.
+
+---
+
+### TASK 4: STACK AND QUEUE IMPLEMENTATION
+
+**Approach Used:** Array-Based Implementation
+
+**Stack:**
+
+| Operation | Time Complexity |
+|---|---|
+| Push | O(1) |
+| Pop | O(1) |
+| Display | O(n) |
+
+**Queue:**
+
+| Operation | Time Complexity |
+|---|---|
+| Enqueue | O(1) |
+| Dequeue | O(1) |
+| Display | O(n) |
+
+**Space Complexity:** O(n) for both Stack and Queue.
+
+**Justification:**
+- Stack follows LIFO (Last In, First Out). It is suitable for reversing the last adjustment.
+- Queue follows FIFO (First In, First Out). It is suitable for processing manual-review transactions in arrival order.
+
+Both are implemented using arrays without built-in collection classes.
+
+---
+
+### TASK 5: DIVIDE AND CONQUER
+
+**Approaches Used:** Brute Force and Divide and Conquer
+
+| Complexity | Brute Force | Divide and Conquer |
+|---|---|---|
+| Best Case | O(n) | O(n) |
+| Average Case | O(n) | O(n) |
+| Worst Case | O(n) | O(n) |
+| Space Complexity | O(1) | O(log n) |
+
+**Justification:**
+- Brute Force scans all transaction amounts to identify the minimum and maximum values.
+- Divide and Conquer divides the array into smaller parts, finds the minimum and maximum in each part, and combines the results.
+
+Divide and Conquer reduces the number of comparisons compared with a straightforward scan, although both approaches have O(n) time complexity.
+
+---
+
+## OVERALL CONCLUSION
+
+This assignment helped implement searching, sorting, duplicate detection, Stack, Queue, and Divide and Conquer techniques using Java.
+
+The complexity analysis helps understand the time and space requirements of different approaches and select suitable techniques for transaction processing systems.
